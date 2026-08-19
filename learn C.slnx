@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../machine code Calculate/machine code Calculate.vcxproj" Id="8d0e056b-8a7a-446e-b726-29a5e2c24659" />
+  <Project Path="learn C.vcxproj" Id="75f69bb2-9baf-4f69-8c88-f3d8a7c4300e" />
+</Solution>
